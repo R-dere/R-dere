@@ -1,5 +1,5 @@
 ## Hi!
-I’m currently working on a few python projects and am currently learning C#. I'm especially good at pygame and have released a game on itch.io under a different username.
+I’m currently working on a few python projects and am currently learning GDScript I'm especially good at pygame and have released a game on itch.io under a different username.
 - 👯 I’m looking to collaborate on anything that will strengthen my knowledge of programming
 - 📫 How to reach me: my E-mail is vyxxer@keemail.me 
 - 😄 Pronouns: She/they
